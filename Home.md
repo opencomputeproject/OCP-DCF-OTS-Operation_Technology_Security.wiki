@@ -1,4 +1,4 @@
-![Operation-Technology-Security_logo](https://github.com/opencomputeproject/OCP-DCF-OTS-Operation_Technology_Security/assets/111308254/a31d41c2-90a8-4965-9272-822696a89852)
+<img src="https://github.com/opencomputeproject/OCP-DCF-OTS-Operation_Technology_Security/assets/111308254/a31d41c2-90a8-4965-9272-822696a89852" width="125" alt="OCP Operation Technology Security logo" />
 
 # Welcome to the OCP Operation Technology and Security Sub-Project WIKI!
 
